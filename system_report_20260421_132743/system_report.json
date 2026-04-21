@@ -1,0 +1,310 @@
+{
+  "timestamp": "2026-04-21T13:27:43.420186",
+  "system_info": {
+    "timestamp": "2026-04-21T13:27:43.420191",
+    "os": {
+      "system": "Windows",
+      "release": "11",
+      "version": "10.0.22621",
+      "machine": "AMD64",
+      "processor": "Intel64 Family 6 Model 167 Stepping 1, GenuineIntel",
+      "hostname": "KM-SYSADMIN03"
+    },
+    "cpu": {
+      "physical_cores": 6,
+      "total_cores": 12,
+      "max_frequency": 2592.0,
+      "current_frequency": 2592.0,
+      "usage_percent": 6.1,
+      "usage_per_core": [
+        0.0,
+        10.9,
+        9.4,
+        21.9,
+        6.2,
+        0.0,
+        3.1,
+        0.0,
+        0.0,
+        0.0,
+        9.4,
+        0.0
+      ]
+    },
+    "memory": {
+      "total": 34231402496,
+      "available": 13437472768,
+      "used": 20793929728,
+      "percent": 60.7
+    },
+    "disk": [
+      {
+        "device": "C:\\",
+        "mountpoint": "C:\\",
+        "file_system": "NTFS",
+        "total_gb": 476.18,
+        "used_gb": 363.11,
+        "free_gb": 113.06,
+        "percent": 76.3
+      },
+      {
+        "device": "D:\\",
+        "mountpoint": "D:\\",
+        "file_system": "NTFS",
+        "total_gb": 3725.5,
+        "used_gb": 2142.59,
+        "free_gb": 1582.92,
+        "percent": 57.5
+      }
+    ],
+    "network": {
+      "bytes_sent_mb": 24227.3,
+      "bytes_recv_mb": 312440.48,
+      "packets_sent": 167515246,
+      "packets_recv": 319966410
+    },
+    "boot_time": "2026-04-06T11:54:28.318577",
+    "gpu": {
+      "name": "NVIDIA GeForce GT 710",
+      "memory_mb": -2048.0,
+      "driver_version": "27.21.14.5671"
+    }
+  },
+  "metrics": {
+    "timestamp": "2026-04-21T13:27:45.488920",
+    "cpu_percent": 4.0,
+    "memory_percent": 60.7,
+    "memory_used_mb": 19810.82,
+    "disk_usage": [],
+    "network_speed": {
+      "bytes_sent_per_sec": 0,
+      "bytes_recv_per_sec": 0
+    },
+    "processes_count": 389
+  },
+  "top_processes": {
+    "timestamp": "2026-04-21T13:27:49.708056",
+    "sort_by": "annotation=str required=False default='cpu' alias='sort_by' json_schema_extra={} metadata=[_PydanticGeneralMetadata(pattern='^(cpu|memory)$')]",
+    "limit": 30,
+    "processes": [
+      {
+        "pid": 3092,
+        "memory_percent": 11.273864833469661,
+        "name": "MemCompression",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 33568,
+        "memory_percent": 1.933369198289012,
+        "name": "Code.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 26752,
+        "memory_percent": 1.9178617530401054,
+        "name": "browser.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 20896,
+        "memory_percent": 1.845385984619869,
+        "name": "vkgostproxyserver.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 5292,
+        "memory_percent": 1.4519563551568717,
+        "name": "browser.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 5028,
+        "memory_percent": 1.418524409149584,
+        "name": "explorer.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 1728,
+        "memory_percent": 1.3156798937835725,
+        "name": "Code.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 13672,
+        "memory_percent": 1.2948118501770194,
+        "name": "vkworkspace.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 40360,
+        "memory_percent": 1.2276847144930956,
+        "name": "language_server_windows_x64.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 29424,
+        "memory_percent": 0.9873073475137113,
+        "name": "browser.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 29388,
+        "memory_percent": 0.9730323612622103,
+        "name": "Code.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 9840,
+        "memory_percent": 0.8645640038692034,
+        "name": "SearchHost.exe",
+        "status": "stopped",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 40100,
+        "memory_percent": 0.8052623845377369,
+        "name": "Telegram.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 14560,
+        "memory_percent": 0.8003804110334516,
+        "name": "Taskmgr.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 36068,
+        "memory_percent": 0.7508068418465538,
+        "name": "browser.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 17780,
+        "memory_percent": 0.7350600841709667,
+        "name": "vivaldi.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 5844,
+        "memory_percent": 0.710722010377544,
+        "name": "QtWebEngineProcess.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 32916,
+        "memory_percent": 0.6720251909832821,
+        "name": "browser.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 34848,
+        "memory_percent": 0.6221644468843676,
+        "name": "vivaldi.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 4628,
+        "memory_percent": 0.6052450583180453,
+        "name": "avp.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 27452,
+        "memory_percent": 0.5887564321197482,
+        "name": "browser.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 17416,
+        "memory_percent": 0.5545586863470824,
+        "name": "vivaldi.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 4072,
+        "memory_percent": 0.5520100090029335,
+        "name": "vivaldi.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 13916,
+        "memory_percent": 0.5457998515305704,
+        "name": "powershell.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 3328,
+        "memory_percent": 0.5407144624636065,
+        "name": "QtWebEngineProcess.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 39796,
+        "memory_percent": 0.4963938010423492,
+        "name": "vivaldi.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 41208,
+        "memory_percent": 0.4933425676021708,
+        "name": "browser.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 22236,
+        "memory_percent": 0.47575310424114264,
+        "name": "browser.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 21732,
+        "memory_percent": 0.47382663920636336,
+        "name": "browser.exe",
+        "status": "running",
+        "cpu_percent": 0
+      },
+      {
+        "pid": 2668,
+        "memory_percent": 0.4536765328798522,
+        "name": "QtWebEngineProcess.exe",
+        "status": "running",
+        "cpu_percent": 0
+      }
+    ]
+  },
+  "windows_logs": {
+    "Application": {
+      "error": "Не удалось получить логи"
+    },
+    "System": {
+      "error": "Не удалось получить логи"
+    }
+  }
+}

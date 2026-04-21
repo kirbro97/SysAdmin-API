@@ -1,0 +1,37 @@
+# .gitignore
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Логи
+logs/
+*.log
+system_report_*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Файлы настроек
+.env
+*.local
+
+# Временные файлы
+temp_report_*.json
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+.zip
